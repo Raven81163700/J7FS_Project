@@ -1,0 +1,19 @@
+# 渲染、QA 与日志产物
+work/qa/
+work/render/
+work/logs/
+outputs/
+Persistent/Deliverables/J7FS_Preview.png
+*.mp4
+*.mov
+
+# 缓存与临时文件
+__pycache__/
+*.pyc
+*.pyo
+*.blend1
+*.blend2
+optix7cache.db
+.DS_Store
+Thumbs.db
+desktop.ini

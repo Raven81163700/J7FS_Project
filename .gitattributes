@@ -1,0 +1,10 @@
+# 二进制资产
+*.png binary
+*.jpg binary
+*.blend binary
+*.zip binary
+
+# 仅这三个体积最大的交付文件使用 Git LFS（账户 LFS 配额有限）
+Persistent/Deliverables/J7FS.blend filter=lfs diff=lfs merge=lfs -text
+Persistent/Deliverables/J7FS.glb filter=lfs diff=lfs merge=lfs -text
+Persistent/Deliverables/J7FS.fbx filter=lfs diff=lfs merge=lfs -text
