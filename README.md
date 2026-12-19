@@ -3,6 +3,11 @@
 歼-7FS 静态三维美术复原模型（编号 139，白／红涂装），Blender 4.3.2 LTS 制作。
 本仓库只收录工程、模型、贴图与建模脚本等资产，不包含渲染成图和渲染过程产物。
 
+## 原版与架空改型
+
+- [原版静态母版](Persistent/Deliverables/J7FS.blend) 保留在原路径，未改装机炮。改型前的整库快照见 [original-before-r30](https://github.com/Raven81163700/J7FS_Project/tree/original-before-r30)。
+- [R30 双炮改型 v2](Variants/R30-II/README.md) 是单独的静态美术版本，包含[整机 Blender 工程](Variants/R30-II/Modeling/J7FS_139_R30.blend)、[整机 GLB](Variants/R30-II/Exports/J7FS_139_R30.glb)、组件和重建脚本。原版 V6 动画工程保持不变。
+
 ## 目录
 
 | 路径 | 内容 |
@@ -22,11 +27,13 @@
 
 ## 获取仓库与 Git LFS
 
-三个大文件使用 Git LFS 管理：
+原版静态工程的三个大文件使用 Git LFS 管理：
 
 - `Persistent/Deliverables/J7FS.blend`
 - `Persistent/Deliverables/J7FS.glb`
 - `Persistent/Deliverables/J7FS.fbx`
+
+改型的整机 Blender 文件和 GLB 也使用 Git LFS。改型目录中的 Original 引用与原版母版相同的 LFS 对象。
 
 克隆前请先安装 Git LFS：
 

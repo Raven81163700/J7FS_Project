@@ -1,0 +1,38 @@
+{
+  "C1_Study.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 13,
+    "triangles": 58704,
+    "nodes": 3,
+    "images": 3,
+    "materials": 9,
+    "external": false,
+    "messages": [],
+    "truncated": false
+  },
+  "J7FS_139_R30.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 549,
+    "triangles": 1379288,
+    "nodes": 206,
+    "images": 29,
+    "materials": 76,
+    "external": false,
+    "messages": [],
+    "truncated": false
+  },
+  "R30_Components.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 15,
+    "triangles": 111108,
+    "nodes": 8,
+    "images": 3,
+    "materials": 8,
+    "external": false,
+    "messages": [],
+    "truncated": false
+  }
+}

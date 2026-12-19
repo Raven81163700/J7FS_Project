@@ -1,0 +1,48 @@
+{
+  "version": "4.3.2",
+  "stock": 198,
+  "revision": 206,
+  "unchanged": 195,
+  "changed": [
+    "01 | Pressure shell • framed openings",
+    "02 | Lower fillet and spill grille.L",
+    "02 | Lower fillet and spill grille.R"
+  ],
+  "added": [
+    "02 | Original spill grille.L",
+    "02 | Original spill grille.R",
+    "R30 | 01 Dark cheek.L",
+    "R30 | 02 Plain opening.L",
+    "R30 | 03 Long enamel shroud.L",
+    "R30 | 04 Saddle and access panels.L",
+    "R30 | 01 Dark cheek.R",
+    "R30 | 02 Plain opening.R",
+    "R30 | 03 Long enamel shroud.R",
+    "R30 | 04 Saddle and access panels.R"
+  ],
+  "same_materials": true,
+  "packed_bitmaps": 30,
+  "same_bitmaps": true,
+  "skin_uv_equal": true,
+  "skin_topology_equal": true,
+  "changed_vertices": 1832,
+  "actions": 0,
+  "external_libraries": 0,
+  "unrelated_surface_intersections": {},
+  "mirror_error_m": {
+    "R30 | 01 Dark cheek.L": 0.0,
+    "R30 | 02 Plain opening.L": 0.0,
+    "R30 | 03 Long enamel shroud.L": 0.0,
+    "R30 | 04 Saddle and access panels.L": 0.0
+  },
+  "degenerate_faces": {
+    "R30 | 01 Dark cheek.L": 0,
+    "R30 | 02 Plain opening.L": 0,
+    "R30 | 03 Long enamel shroud.L": 0,
+    "R30 | 04 Saddle and access panels.L": 0,
+    "R30 | 01 Dark cheek.R": 0,
+    "R30 | 02 Plain opening.R": 0,
+    "R30 | 03 Long enamel shroud.R": 0,
+    "R30 | 04 Saddle and access panels.R": 0
+  }
+}
